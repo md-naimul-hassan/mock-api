@@ -11,8 +11,6 @@ coverage
 next-env.d.ts
 
 # Environment (keep the examples)
-.env
-.env.local
 .env.*.local
 !.env.example
 
@@ -25,3 +23,4 @@ next-env.d.ts
 
 # Vercel CLI
 .vercel
+config.bat

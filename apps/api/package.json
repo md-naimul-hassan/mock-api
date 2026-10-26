@@ -6,9 +6,9 @@
   "main": "dist/server.js",
   "type": "commonjs",
   "scripts": {
-    "dev": "tsx watch --clear-screen=false src/server.ts",
-    "build": "pnpm --filter @mockapis/api-spec run build && rimraf dist && tsc -p tsconfig.build.json",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch --clear-screen=false src/server.ts",
+    "build": "node init && pnpm --filter @mockapis/api-spec run build && rimraf dist && tsc -p tsconfig.build.json",
+    "start": "node init && node dist/server.js",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
